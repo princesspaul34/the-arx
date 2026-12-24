@@ -169,7 +169,7 @@ body.page-leave{opacity:0;transition:opacity .25s ease}
 }
 
 /* THE ARX brand system: ink, gold, open sky and cloud. */
-:root{--arx-ink:#15120b;--arx-gold:#b58a12;--arx-deep:#7a5c06;--arx-soft:#f0dfa6;--arx-sky:#bfe1f7;--arx-mist:#e8f4fc;--arx-blue:#1f5f94;--arx-cloud:#f7fafc;--arx-slate:#3d4650;--arx-green:#3f7d2e;--arx-red:#c62f25}
+:root{--arx-ink:#15120b;--arx-gold:#b58a12;--arx-deep:#7a5c06;--arx-soft:#f0dfa6;--arx-sky:#d6d7d8;--arx-mist:#eceeef;--arx-blue:#1f5f94;--arx-cloud:#f7fafc;--arx-slate:#3d4650;--arx-green:#3f7d2e;--arx-red:#c62f25}
 body{background:var(--arx-cloud);color:var(--arx-ink)}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:700;text-transform:uppercase;letter-spacing:.015em;color:var(--arx-ink)}
 .section.alt{background:var(--arx-mist)}
@@ -191,7 +191,7 @@ h1,h2,h3,h4{font-family:var(--serif);font-weight:700;text-transform:uppercase;le
 .menu-btn{color:var(--arx-ink)}
 .fav-link{color:var(--arx-ink)}
 .hero,.page-hero{background:var(--arx-sky);color:var(--arx-ink)}
-.hero{background-image:linear-gradient(120deg,#bfe1f7,#d8eefb 55%,#bfe1f7);background-size:100% 100%;animation:none}
+.hero{background-image:linear-gradient(120deg,#d6d7d8,#e5e6e7 55%,#d6d7d8);background-size:100% 100%;animation:none}
 .hero::before,.page-hero::before{background:radial-gradient(ellipse at 82% 18%,rgba(255,255,255,.8) 0 11%,transparent 11.5%),radial-gradient(ellipse at 88% 25%,rgba(255,255,255,.78) 0 14%,transparent 14.5%),radial-gradient(ellipse at 72% 32%,rgba(255,255,255,.75) 0 10%,transparent 10.5%)}
 .hero::after{opacity:.22}
 .hero h1,.page-hero h1,.cta h2{color:var(--arx-ink)}
