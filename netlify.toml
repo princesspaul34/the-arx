@@ -1,0 +1,6 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain HTML, CSS and JavaScript: there is no build command to run.
+# The site's files are published as they are from arx-website/.
+[build]
+  publish = "arx-website"
